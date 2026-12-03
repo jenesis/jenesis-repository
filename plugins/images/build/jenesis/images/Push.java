@@ -25,8 +25,8 @@ import build.jenesis.BuildStepResult;
  * release is dry, and names what it would push. The version it publishes as is the one thing set per invocation, and
  * it comes from {@code PUSH_VERSION} with the registry credentials.
  *
- * <p>{@link #shouldCacheRemotely} declines the <em>shared</em> build cache while leaving the local one: a push's
- * effect is in a registry, and a shared cache answering this step would report a push that never happened.
+ * <p>A push that published answers {@code cached(false)}: its effect is in a registry, and a cache answering this
+ * step would report a push that never happened. A dry release and a run naming no target are cached as any step.
  *
  * <h2>One naming rule</h2>
  *
@@ -37,14 +37,6 @@ import build.jenesis.BuildStepResult;
  */
 record Push(long version, Configuration configuration, List<String> targets, Signing signing, boolean publish)
         implements BuildStep {
-
-    /** A push's whole value is its effect on a registry, and that effect does not travel in a step output - so a
-     *  shared cache answering this step would report a push that never happened. The local cache is left alone:
-     *  it only ever replays a run this machine really made. */
-    @Override
-    public boolean shouldCacheRemotely() {
-        return false;
-    }
 
 
     private static final String DEFAULT_VERSION = "1.0.0";
@@ -64,7 +56,7 @@ record Push(long version, Configuration configuration, List<String> targets, Sig
         if (targets.isEmpty()) {
             // An initial run executes every step regardless of shouldRun, since there is no previous output to
             // reuse. Naming no target means naming no work, not an error.
-            return CompletableFuture.completedStage(new BuildStepResult(true));
+            return CompletableFuture.completedStage(new BuildStepResult());
         }
         List<String> built = manifest(arguments, Images.MANIFEST);
         if (built.isEmpty()) {
@@ -83,7 +75,7 @@ record Push(long version, Configuration configuration, List<String> targets, Sig
         if (!publish) {
             System.out.println("[images] a dry release would publish " + images + " and " + charts.size()
                     + " chart(s) to " + targets + " - -Djenesis.release.publish=true publishes them");
-            return CompletableFuture.completedStage(new BuildStepResult(true));
+            return CompletableFuture.completedStage(new BuildStepResult());
         }
         if (!Cli.available("docker")) {
             throw new IllegalStateException("docker is not on the PATH, so no image can be tagged or pushed.");
@@ -113,7 +105,7 @@ record Push(long version, Configuration configuration, List<String> targets, Sig
         for (String target : targets) {
             publish(target, images, charts, release, context.next(), sboms);
         }
-        return CompletableFuture.completedStage(new BuildStepResult(true));
+        return CompletableFuture.completedStage(new BuildStepResult().cached(false));
     }
 
     /** What the build said it produced, read from its own manifest rather than derived a second time. */

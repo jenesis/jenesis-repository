@@ -89,14 +89,6 @@ public class Images implements BuildExecutorModule {
         /** A staged context directory is named for the module's build identity, each path segment encoded. */
         private static final String PREFIX = "module-";
 
-        /** An image build's effect is in the local Docker daemon, which no step output carries - so another
-         *  machine's cached result would name images this one does not have. See {@link Push} for the same
-         *  reasoning about a registry, and {@link Charts} for the step where it does not apply. */
-        @Override
-        public boolean shouldCacheRemotely() {
-            return false;
-        }
-
         @Override
         public CompletionStage<BuildStepResult> apply(Executor executor,
                                                       BuildStepContext context,
@@ -141,7 +133,9 @@ public class Images implements BuildExecutorModule {
                 sbom(module(image.getValue()), image.getKey(), arguments, context.next());
             }
             Files.write(context.next().resolve(MANIFEST), contexts.sequencedKeySet());
-            return CompletableFuture.completedStage(new BuildStepResult(true));
+            // The images are in the local Docker daemon, which no step output carries, so a cached result would name
+            // images this machine does not have.
+            return CompletableFuture.completedStage(new BuildStepResult().cached(false));
         }
 
         /**

@@ -75,7 +75,7 @@ record Charts(long version, Configuration configuration) implements BuildStep {
             packaged.add(packageChart(source, overlay, chart, out, context.next()));
         }
         Files.write(context.next().resolve(MANIFEST), packaged);
-        return CompletableFuture.completedStage(new BuildStepResult(true));
+        return CompletableFuture.completedStage(new BuildStepResult());
     }
 
     /**
