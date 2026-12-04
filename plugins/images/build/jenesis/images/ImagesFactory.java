@@ -22,6 +22,6 @@ public class ImagesFactory implements BuildModuleFactory {
                                       String group,
                                       Map<String, Repository> repositories,
                                       Map<String, Resolver> resolvers) {
-        return new Images(properties, environment.flag("release.publish"));
+        return new Images(properties, environment.flag("release.publish", Environment.Setting.COMMAND));
     }
 }
