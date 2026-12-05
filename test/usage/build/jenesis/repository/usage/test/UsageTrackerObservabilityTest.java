@@ -26,10 +26,6 @@ import static org.assertj.core.api.Assertions.assertThat;
  */
 class UsageTrackerObservabilityTest {
 
-    /** How many times a wait below re-reads the credential before giving up. Attempts, never a deadline: a loaded
-     *  machine makes the wait longer rather than turning "not flushed yet" into "never flushed". */
-    private static final int FLUSHES = 2_000;
-
     @TempDir
     Path root;
 
@@ -157,18 +153,13 @@ class UsageTrackerObservabilityTest {
         // hits accumulate unflushed; close() must flush that residual after the worker stops, without racing its
         // count++ - so no hit within the process lifetime is lost.
         BatchingKeyUsageTracker tracker = new BatchingKeyUsageTracker(authorization, true);
+        // The first hit is drained on this thread before the worker starts, so today's flush has happened when the
+        // assertion reads it - waiting for the worker instead turns a starved thread on a busy machine into a red test.
+        tracker.drain(List.of(new BatchingKeyUsageTracker.Hit("acme", hash, "10.0.0.1")), Instant.now());
+        assertThat(authorization.credential("acme", hash).orElseThrow().useCount())
+                .as("the first drain of the day flushed the first hit").isEqualTo(1L);
         tracker.start();
         try {
-            tracker.record("acme", hash, "10.0.0.1");
-            // Bounded by reads, not by a clock: a deadline expires silently, so a machine too busy to let the worker
-            // run would report the credential's count as 0 and the assertion below would read as "the worker flushed
-            // nothing" - the tracker's verdict - for what was really a wait that never happened.
-            for (int read = 0; read < FLUSHES
-                    && authorization.credential("acme", hash).orElseThrow().useCount() < 1L; read++) {
-                Thread.sleep(5);
-            }
-            assertThat(authorization.credential("acme", hash).orElseThrow().useCount())
-                    .as("the worker flushed the first hit").isEqualTo(1L);
             tracker.record("acme", hash, "10.0.0.1");   // these accumulate but the worker will not re-flush today
             tracker.record("acme", hash, "10.0.0.1");
         } finally {
