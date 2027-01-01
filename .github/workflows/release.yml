@@ -185,38 +185,18 @@ jobs:
           JRELEASER_SCOOP_GITHUB_TOKEN: ${{ secrets.SCOOP_GITHUB_TOKEN }}
 
       # SDKMAN waits until the jenrepo candidate exists there: then uncomment this step and set the SDKMAN_EMAIL and
-      # SDKMAN_PASSWORD secrets.
+      # SDKMAN_PASSWORD secrets. It runs from a configuration of its own, as JReleaser validates every credential a
+      # configuration can need and this step is given those of SDKMAN alone.
       # - name: Publish the SDKMAN candidate
+      #   uses: jreleaser/release-action@90ac653bb9c79d11179e65d81499f3f34527dcd5 # 2.5.0
+      #   with:
+      #     version: latest
+      #     arguments: publish --config-file jreleaser-sdkman.yml
       #   env:
-      #     VERSION: ${{ steps.version.outputs.version }}
-      #     EMAIL: ${{ secrets.SDKMAN_EMAIL }}
-      #     PASSWORD: ${{ secrets.SDKMAN_PASSWORD }}
-      #   run: |
-      #     if [ -z "${EMAIL}" ] || [ -z "${PASSWORD}" ]; then
-      #       echo "No SDKMAN credentials: set the SDKMAN_EMAIL and SDKMAN_PASSWORD secrets." >&2
-      #       exit 1
-      #     fi
-      #     TOKEN="$(curl -sS --fail-with-body https://state.sdkman.io/login \
-      #       -H 'Content-Type: application/json' \
-      #       -d "$(jq -n --arg email "${EMAIL}" --arg password "${PASSWORD}" \
-      #               '{email: $email, password: $password}')" | jq -r '.token // empty')"
-      #     if [ -z "${TOKEN}" ]; then
-      #       echo "SDKMAN returned no token for ${EMAIL}." >&2
-      #       exit 1
-      #     fi
-      #     echo "::add-mask::${TOKEN}"
-      #     DOWNLOAD="https://github.com/jenesis/jenesis-repository/releases/download/v${VERSION}/jenrepo-${VERSION}.zip"
-      #     curl -fsIL -o /dev/null "${DOWNLOAD}"
-      #     curl -sS --fail-with-body -X POST https://state.sdkman.io/versions \
-      #       -H "Authorization: Bearer ${TOKEN}" \
-      #       -H 'Content-Type: application/json' \
-      #       -d "$(jq -n \
-      #               --arg candidate jenrepo \
-      #               --arg version "${VERSION}" \
-      #               --arg url "${DOWNLOAD}" \
-      #               --arg sha256sum "$(sha256sum "sdk/jenrepo-${VERSION}.zip" | cut -d' ' -f1)" \
-      #               '{candidate: $candidate, version: $version, platform: "UNIVERSAL", visible: true,
-      #                 url: $url, sha256sum: $sha256sum, tags: ["latest"]}')"
+      #     JRELEASER_PROJECT_VERSION: ${{ steps.version.outputs.version }}
+      #     JRELEASER_GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      #     JRELEASER_SDKMAN_USERNAME: ${{ secrets.SDKMAN_EMAIL }}
+      #     JRELEASER_SDKMAN_PASSWORD: ${{ secrets.SDKMAN_PASSWORD }}
 
       - name: Publish the jenrepo packslip for mise
         uses: jdx/packslip@74c75db7d611b36dd5a157999ec16cf823ccf80c # v1.2.0

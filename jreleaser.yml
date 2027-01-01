@@ -55,8 +55,7 @@ distributions:
       repository:
         owner: jenesis
         name: scoop-bucket
-    # SDKMAN is published from release.yml against state.sdkman.io once the candidate exists, since JReleaser speaks
-    # only SDKMAN's retired vendor API; the step there is commented out until then.
+    # SDKMAN is published from jreleaser-sdkman.yml by a step of release.yml, commented out until the candidate exists.
 
 checksum:
   individual: true

@@ -1,0 +1,33 @@
+# Publishes the jenrepo client to SDKMAN, apart from jreleaser.yml so that it needs the SDKMAN credentials alone: JReleaser
+# validates every credential a configuration can need.
+project:
+  name: jenesis-repository
+  description: A dual-layout artifact repository serving the Maven layout, the Jenesis module layout and OCI from one content-addressed store.
+  authors: [Rafael Winterhalter]
+  license: Apache-2.0
+  copyright: 2026 Rafael Winterhalter
+  links:
+    homepage: https://github.com/jenesis/jenesis-repository
+  languages:
+    java:
+      groupId: build.jenesis
+      artifactId: build.jenesis.repository
+      version: '25'
+
+release:
+  github:
+    owner: jenesis
+    name: jenesis-repository
+    branch: main
+    tagName: 'v{{projectVersion}}'
+
+# MAJOR tags a version stable and latest, which makes it the one `sdk install` resolves.
+distributions:
+  jenrepo:
+    type: JAVA_BINARY
+    artifacts:
+      - path: 'sdk/jenrepo-{{projectVersion}}.zip'
+    sdkman:
+      active: ALWAYS
+      candidate: jenrepo
+      command: MAJOR
