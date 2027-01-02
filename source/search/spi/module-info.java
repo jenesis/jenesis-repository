@@ -6,10 +6,6 @@
  * answers by name. It depends only on the store SPI: the Lucene index, its sweep and its reader are in
  * {@code build.jenesis.repository.search.lucene}, and the search both surfaces call is in
  * {@code build.jenesis.repository.search.service}.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.search {
     requires transitive build.jenesis.repository.store;

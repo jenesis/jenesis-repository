@@ -6,8 +6,6 @@
  * <p>{@code java.base} only - names and a shape rule, no store - so every module that writes into the store, and the
  * store SPI itself, can use it without weight or a cycle. The store keeps bytes under keys and does not know what the
  * keys mean; this says what they mean.
- *
- * @jenesis.release 25
  */
 module build.jenesis.repository.scope {
     exports build.jenesis.repository.scope;

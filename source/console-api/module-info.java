@@ -4,10 +4,6 @@
  * an artifact's origin trail and a folder's children - so what an operator can click can also be scripted. It provides
  * {@link build.jenesis.repository.server.kernel.ServerModuleProvider}, so the server names none of these endpoints.
  * Open so Spring can reflect over the controllers.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.console.api {
     requires build.jenesis.repository.store;

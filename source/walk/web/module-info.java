@@ -6,8 +6,6 @@
  * that a walk reads every object in the store and what the last run of each entry measured. It reaches
  * {@code WalkRuns}, as the admin endpoint does, so the console, the API and the CLI are one capability; the document
  * itself is the {@code walks} setting.
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.walk.web {
     requires build.jenesis.repository.ui;

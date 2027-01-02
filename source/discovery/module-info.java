@@ -7,10 +7,6 @@
  * {@link build.jenesis.repository.discovery.RepositoryDiscovery} answers where a request path's file is, remembering
  * each domain's answer for {@code discovery-ttl}. Maven's version order, which a key's {@code .since} is read in, is
  * the resolver's own.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.discovery {
     requires build.jenesis.repository.net.http;

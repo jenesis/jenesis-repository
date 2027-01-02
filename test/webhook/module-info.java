@@ -7,13 +7,10 @@
  * outbox state; and the payload carries the authoritative tenant/repository stamped by the pass. The payload is
  * small metadata, never an artifact, and every bit of state is a store object.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.webhook
  * @jenesis.alias wiremock.core org.wiremock/wiremock-core
  * @jenesis.alias wiremock.jetty org.wiremock/wiremock-jetty
  * @jenesis.alias wiremock.httpclient org.wiremock/wiremock-httpclient-apache5
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.webhook.test {
     requires build.jenesis.repository.webhook;

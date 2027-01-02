@@ -6,11 +6,7 @@
  * {@code org.apache.tomcat.embed.el} it exports {@code jakarta.el} beside the real module, and the boot layer refuses to
  * resolve. Exclusions are inherited from sibling modules, so removing one copy proves nothing until every copy goes.
  *
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
- * @jenesis.release 25
  * @jenesis.exclude spring.boot.starter.jetty org.apache.tomcat.embed/tomcat-embed-el
- *
  */
 open module build.jenesis.repository.ui.admin {
     exports build.jenesis.repository.ui.admin;

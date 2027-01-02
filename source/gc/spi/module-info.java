@@ -9,10 +9,6 @@
  * through {@code build.jenesis.repository.format.BlobReferences}. A referenced, relied-on or in-flight blob is never
  * deleted: the sweep and a publish relying on condemned bytes contend for the {@code gc/condemned/<hash>} marker by
  * compare-and-set.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.gc {
     requires transitive build.jenesis.repository.store;

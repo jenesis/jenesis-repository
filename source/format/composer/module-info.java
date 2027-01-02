@@ -5,10 +5,6 @@
  * {@link build.jenesis.repository.format.ArtifactLayout} declaring the {@code "Packagist"} ecosystem. It proxies an
  * upstream Composer-v2 repository, rewriting each {@code dist.url} through this registry, and imports a
  * {@code composer} repository through its own publish path.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.format.composer {
     requires build.jenesis.repository.format;

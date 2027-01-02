@@ -5,10 +5,6 @@
  * serves the chain descriptor and {@code GET /api/index/chunks/{id}} streams an immutable, content-addressed chunk, so
  * a consumer syncs by fetching the descriptor and only the chunks it has not seen. Open so Spring can reflect over the
  * controller and its configuration.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.index.web {
     exports build.jenesis.repository.index.web;

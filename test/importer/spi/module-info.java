@@ -8,10 +8,7 @@
  * that no edge builds a source through the unscreened seam is {@code ImportFetchScreenGuardTest}, which lives in
  * {@code test/server} because that is where an edge would appear.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.importer
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.importer.test {
     requires build.jenesis.repository.importer;

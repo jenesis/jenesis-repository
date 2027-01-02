@@ -19,11 +19,8 @@
  * produced, so a verifier can be driven over material of exactly the right shape without a container. The suite
  * that needs the real ones drives the official images instead, and says so.
  *
- * @jenesis.release 25
  * @jenesis.alias org.bouncycastle.pkix org.bouncycastle/bcpkix-jdk18on
  * @jenesis.alias org.bouncycastle.provider org.bouncycastle/bcprov-jdk18on
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.sigstore.testkit {
     // Test support only; nothing here ships.

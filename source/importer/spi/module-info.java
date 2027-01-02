@@ -5,10 +5,6 @@
  * a provider. A walk that cannot continue fails with an {@link build.jenesis.repository.importer.ImportFailure}
  * classified by kind. Every URL a migration fetches passes {@link build.jenesis.repository.importer.ImportScreen} on
  * the fetcher a connector is handed.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.importer {
     requires transitive build.jenesis.repository.format;

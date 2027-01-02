@@ -5,10 +5,6 @@
  * it before anything is done, and then loads its content through {@code Demo}, the run's own way to create, configure,
  * publish and fetch, which records every outcome. The contract carries nothing but {@code java.base}; the console
  * module that offers the demo and runs it is a module of its own.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.demo {
     exports build.jenesis.repository.demo;

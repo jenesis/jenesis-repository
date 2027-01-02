@@ -9,11 +9,8 @@
  * user from the id token with no user-info endpoint (no network); the OAuth2 leg fetches a loopback user-info endpoint.
  * That end-to-end leg needs the console security / store packages exported to this test module.
  *
- * @jenesis.release 25
  * @jenesis.exclude spring.security.oauth2.client com.nimbusds/oauth2-oidc-sdk
  * @jenesis.test build.jenesis.repository.auth.oidc
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.auth.oidc.test {
     requires build.jenesis.repository.auth.oidc;

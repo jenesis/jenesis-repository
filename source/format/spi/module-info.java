@@ -16,10 +16,6 @@
  * declaring a mark needs {@code IconResource} on its own compile path.
  * {@link build.jenesis.repository.format.FormatMarks} is this family's half of that: only the mapping from a
  * storage namespace or an ecosystem to the format that owns it, over the shared resolution.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.format {
     requires transitive build.jenesis.repository.icon;

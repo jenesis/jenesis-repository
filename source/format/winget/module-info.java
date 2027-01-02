@@ -14,10 +14,6 @@
  * <p>It is also an {@link build.jenesis.repository.format.ArtifactLayout} for the {@code "WinGet"} ecosystem and a
  * {@link build.jenesis.repository.format.RepositoryImporter}. There is no proxy leg: the default community source is a
  * pre-built signed index package whose installers live on vendors' hosts, so no upstream speaks these routes.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.format.winget {
     requires build.jenesis.repository.format;

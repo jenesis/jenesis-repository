@@ -3,10 +3,7 @@
  * dataset's {@code MAL-} records are taken and each is flagged malicious, and the fail-closed answer to a query that
  * did not succeed - against a fixed endpoint, with no network and no framework.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.compliance.openssf
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.compliance.openssf.test {
     requires build.jenesis.repository.compliance.openssf;

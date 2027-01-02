@@ -4,10 +4,6 @@
  * parts, and the passes that discover keys, fetch the Sigstore root and sweep retroactively. Each scheme's verifier is a
  * discovered {@code SignatureScheme}, so no cryptographic library is imported here. Without this module inbound
  * signatures are not checked.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.compliance.signatures {
     requires build.jenesis.repository.net;

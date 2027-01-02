@@ -6,11 +6,8 @@
  * {@code <account>.dkr.ecr.<region>.amazonaws.com} or {@code <domain>-<owner>.d.codeartifact.<region>.amazonaws.com}
  * is the whole configuration, and no secret is ever stored.
  *
- * @jenesis.release 25
  * @jenesis.exclude software.amazon.awssdk.services.ecr io.netty/netty-codec-marshalling io.netty/netty-codec-protobuf
  * @jenesis.exclude software.amazon.awssdk.services.codeartifact io.netty/netty-codec-marshalling io.netty/netty-codec-protobuf
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.upstream.aws {
     requires build.jenesis.repository.upstream;

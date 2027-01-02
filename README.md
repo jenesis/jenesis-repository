@@ -144,7 +144,7 @@ it. `deploy/README.md` says what each one takes.
 ### Dependency versions, and the ones held back
 
 Every dependency's version and checksum is an entry in `build.jenesis/pin-repository.properties`, which every
-module imports with `@jenesis.bom`; no descriptor pins anything of its own. A refresh rewrites the file through the
+module imports through `jenesis.dependency.boms` in `jenesis.properties`; no descriptor pins anything of its own. A refresh rewrites the file through the
 build tool - `java -Xmx4g -Djenesis.dependency.pin=versions -Djenesis.test.skip=true -Djenesis.plugin.images=false
 -Djenesis.pin.file=build.jenesis/pin-repository.properties -Djenesis.pin.groups=main,launcher build/jenesis/Make.java pin`,
 which writes the client's `launcher` group into the file beside the main group and leaves the dry release

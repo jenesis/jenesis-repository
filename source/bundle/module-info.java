@@ -13,10 +13,7 @@
  * <p>{@link build.jenesis.repository.bundle.Server} boots the repository, the console and the build cache under the
  * config name {@code bundle}, because two modules on this path carry a root {@code application.properties}.
  *
- * @jenesis.release 25
  * @jenesis.main build.jenesis.repository.bundle.Server
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.bundle {
     exports build.jenesis.repository.bundle;

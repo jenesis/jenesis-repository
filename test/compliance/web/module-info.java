@@ -3,10 +3,7 @@
  * kit's in-process repositories: a version's closure as the closure pass recorded it, each state the version's
  * document can be in, and what each was screened through.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.compliance.web
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.compliance.web.test {
     requires build.jenesis.repository.closure.spi;

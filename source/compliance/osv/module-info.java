@@ -4,9 +4,6 @@
  * in its own signal space - and its mirror, answering to {@code osv-mirror}, which keeps a copy of OSV's export for the
  * ecosystems the repositories selecting it hold and reads versions against it with each ecosystem's own order.
  *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  * @jenesis.alias us.springett.cvss us.springett/cvss-calculator
  */
 module build.jenesis.repository.compliance.osv {

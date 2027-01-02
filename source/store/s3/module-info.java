@@ -7,10 +7,7 @@
  * ({@code org.jboss.marshalling}, {@code protobuf.javanano}) without {@code static}, failing a boot layer that carries
  * them; the SDK pulls Netty for an async client this store never uses, so the two codecs are excluded.
  *
- * @jenesis.release 25
  * @jenesis.exclude software.amazon.awssdk.services.s3 io.netty/netty-codec-marshalling io.netty/netty-codec-protobuf
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.store.s3 {
     exports build.jenesis.repository.store.s3;

@@ -4,10 +4,7 @@
  * against what is still published, and each row's requirement judged against the version asked about. The declared
  * rows are seeded by the closure pass that keeps them.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.dependents.web
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.dependents.test {
     requires build.jenesis.repository.closure;

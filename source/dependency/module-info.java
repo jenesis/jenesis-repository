@@ -3,10 +3,6 @@
  * format-neutral {@link build.jenesis.repository.dependency.DependencyGraph} of components and edges, which a
  * carried bill turns into a version's closure. A store-agnostic library over streams, holding no
  * persistence, reused by the inventory and analysis modules.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.dependency {
     requires build.jenesis.repository.store;

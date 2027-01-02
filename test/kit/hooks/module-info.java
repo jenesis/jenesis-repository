@@ -14,10 +14,6 @@
  * through the installed formats resolves none for a path no format claims, and every hold record it writes would then
  * be skipped - so the contract would pass vacuously. Only test modules require this kit, so the format reaches no
  * product graph.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.hooks.testkit {
     requires transitive build.jenesis.repository.store;

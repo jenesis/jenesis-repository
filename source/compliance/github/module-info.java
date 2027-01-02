@@ -2,10 +2,6 @@
  * The GitHub Advisory Database feed: a {@link build.jenesis.repository.compliance.SignalSourceProvider} answering to
  * {@code github}, discovered by the compliance gate through {@code ServiceLoader} and composed with every other enabled
  * feed, de-duplicated.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.compliance.github {
     requires org.slf4j;

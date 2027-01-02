@@ -14,10 +14,6 @@
  * many words that the connection is private.
  *
  * <p>Configured at boot from {@code jenrepo.ui.ldap.*}; with no {@code url} the module contributes nothing.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.auth.ldap {
     requires build.jenesis.repository.ui;

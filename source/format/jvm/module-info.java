@@ -6,10 +6,6 @@
  * them and are discovered through {@code ServiceLoader}, and a compile-time edge from a describing module to the
  * described implementation would rebuild every image on every change to that format. The edge runs the other way: the
  * Maven format reads the key from here, so it has one spelling.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.format.jvm {
     requires build.jenesis.repository.settings;

@@ -14,10 +14,6 @@
  *
  * <p>No stored listing: the formula names the file, so a bottle domain is asked for one file at a time. It is an
  * {@link build.jenesis.repository.format.ArtifactLayout} for the {@code "Homebrew"} ecosystem and a {@code BlobLayout}.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.format.homebrew {
     requires build.jenesis.repository.format;

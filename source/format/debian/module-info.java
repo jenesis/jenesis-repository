@@ -6,12 +6,8 @@
  * {@code .xz} and aircompressor's pure-Java zstd for {@code .zst}. A hosted {@code Release} is OpenPGP-signed with
  * Bouncy Castle when a key is provisioned.
  *
- * @jenesis.release 25
- *
  * @jenesis.alias org.bouncycastle.pg org.bouncycastle/bcpg-jdk18on
  * @jenesis.alias aircompressor io.airlift/aircompressor-v3
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.format.debian {
     requires build.jenesis.repository.format;

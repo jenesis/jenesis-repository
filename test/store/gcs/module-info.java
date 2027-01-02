@@ -10,13 +10,10 @@
  * permissions. The cross-backend {@code ArtifactStore} contract itself lives in the shared {@code StoreContract} kit
  * and runs against this backend from a downstream store-backends suite over Google's storage testbench.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.store.gcs
  * @jenesis.alias wiremock.core org.wiremock/wiremock-core
  * @jenesis.alias wiremock.jetty org.wiremock/wiremock-jetty
  * @jenesis.alias wiremock.httpclient org.wiremock/wiremock-httpclient-apache5
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.store.gcs.test {
     requires build.jenesis.repository.store.gcs;

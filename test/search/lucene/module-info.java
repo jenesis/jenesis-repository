@@ -10,10 +10,7 @@
  * walk instance takes a dead worker's pass over without ever committing the partial view, a live foreign claim defers
  * the build, and a split pass is caught by the single-holder guard.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.search.lucene
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.search.lucene.test {
     requires build.jenesis.repository.search;

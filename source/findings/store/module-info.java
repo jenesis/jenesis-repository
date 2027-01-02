@@ -5,10 +5,6 @@
  * lifecycle: eviction deletes the document, and a discarded quarantine hold drops its findings through the
  * {@link build.jenesis.repository.gate.HoldReleaseObserver} this module provides. Without this module the findings SPI
  * resolves to nothing and every writer and surface falls back to the live feeds.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.findings.store {
     requires build.jenesis.repository.findings;

@@ -5,10 +5,6 @@
  * signature verification, key rotation) and minting a short-lived credential on a match. The exchange endpoint
  * discovers it with {@code ServiceLoader}; a deployment without this module answers 501 there - and carries none
  * of the OAuth2/JOSE dependency stack, which lives here rather than in the server.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.oidc {
     requires build.jenesis.repository.server.spi;

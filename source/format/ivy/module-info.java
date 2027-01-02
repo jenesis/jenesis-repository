@@ -8,10 +8,6 @@
  *
  * <p>{@code ivy.xml} is not parsed: the dependency graph comes from SBOMs, so a descriptor is an artifact like any
  * other.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.format.ivy {
     requires build.jenesis.repository.format;

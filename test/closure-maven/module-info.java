@@ -2,10 +2,7 @@
  * The Maven closure in isolation over a real filesystem store: Maven Resolver reading the POMs the repository holds,
  * with parents, properties, managed versions and ranges applied as Maven applies them, and nothing fetched.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.closure.maven
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.closure.maven.test {
     requires build.jenesis.repository.closure;

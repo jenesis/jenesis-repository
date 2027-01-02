@@ -4,10 +4,6 @@
  * licences - from the POM, then a CycloneDX SBOM beside or inside the artifact, then {@code Bundle-License} - and for a
  * POM a subject per dependency of the closure a CycloneDX document published beside it declares. {@code
  * build.jenesis.repository.dependency} supplies the shared SBOM parsers and extractor.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.compliance.maven {
     requires build.jenesis.repository.compliance;

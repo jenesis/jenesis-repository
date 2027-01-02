@@ -4,10 +4,7 @@
  * superseded finding is marked-not-deleted, labels attach and refresh per source, the repository-wide walk filters
  * by coordinate/kind/source/category/severity - plus ServiceLoader discovery of the provider.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.findings.store
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.findings.test {
     requires build.jenesis.repository.findings;

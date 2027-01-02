@@ -4,9 +4,6 @@
  * {@code .reads}, {@code .writes}), and timed on the node's meter registry where one is wired. One module, so the
  * repository node and the build-cache node - which delegates into a segment of the repository's store - meter the same
  * way and their soaks compare.
- *
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.store.metering {
     requires build.jenesis.repository.store;

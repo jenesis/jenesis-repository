@@ -3,10 +3,6 @@
  * {@link build.jenesis.repository.server.kernel.ServerModuleProvider} and a console module over the gate, advisory and
  * findings SPIs - quarantine review, vulnerabilities, findings, health, provenance, signatures, a version's resolved
  * closure. Without it the server carries none of the surface. Open for Spring's reflection.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.compliance.web {
     exports build.jenesis.repository.compliance.web;

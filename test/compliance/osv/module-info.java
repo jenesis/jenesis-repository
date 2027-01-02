@@ -4,10 +4,7 @@
  * thresholds, the change log drawn from the export's change lists, the mirror drawn from the export and read locally,
  * and that a deployment which set nothing asks nothing - against a fixed endpoint, with no network and no framework.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.compliance.osv
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.compliance.osv.test {
     requires build.jenesis.repository.compliance.osv;

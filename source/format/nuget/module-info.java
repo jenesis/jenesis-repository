@@ -3,10 +3,6 @@
  * {@code /nuget/...} - the service index, a multipart {@code .nupkg} push, the flat-container version list and
  * downloads, and the registration index, so {@code dotnet restore} resolves version ranges and the transitive graph.
  * The {@code .nuspec} is read with the JDK XML and JSON written with Jackson.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.format.nuget {
     requires build.jenesis.repository.format;

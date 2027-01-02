@@ -10,10 +10,6 @@
  *
  * <p>No JUnit and no assertion library: the classes are fixtures, nothing here provides a service, and the module
  * is inert on a runtime graph.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.web.testkit {
     requires transitive build.jenesis.repository.server.kernel;

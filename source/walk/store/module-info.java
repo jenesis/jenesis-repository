@@ -5,10 +5,6 @@
  * state lives in the walked store as compare-and-set objects ({@code walks/<consumer>/...}), so a pass survives process
  * death on any node sharing it. Settings: {@code jenrepo.walk.checkpoint} (default 1000), {@code jenrepo.walk.segments}
  * (default 32), {@code jenrepo.walk.ttl} (seconds, default 900).
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.walk.store {
     requires build.jenesis.repository.walk;

@@ -19,10 +19,6 @@
  * {@code exclusiveWithDefault}, {@code installedNames} - an SPI's own {@code resolve} /
  * {@code installed} statics delegate to, so an explicitly selected implementation that is absent, switched off or
  * misconfigured fails loudly instead of silently degrading to the unselected default).
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.store {
     requires build.jenesis.repository.scope;

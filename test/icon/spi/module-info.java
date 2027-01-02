@@ -7,10 +7,7 @@
  * (pinned against a golden document, so a platform that computed a different one fails here), and that it does not
  * collide across a realistic contributor set (measured over one, not assumed).
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.icon
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.icon.test {
     requires build.jenesis.repository.icon;

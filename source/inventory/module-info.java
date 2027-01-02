@@ -16,10 +16,6 @@
  * A walk-carrying inventory also rides the subtree-size roll-up over its own {@code walks/rollup} pass (post-order
  * folder totals folded over the ordered stream with an O(depth) stack, partials flushed with every cursor commit),
  * while the walk-less construction keeps the complete-per-call recursion for on-demand callers.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.inventory {
     requires build.jenesis.repository.store;

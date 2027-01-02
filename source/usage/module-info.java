@@ -4,10 +4,6 @@
  * allowed request's tenant, key hash and source address on a bounded queue off the request path and flushing each
  * credential's count and last use through the authorization store at most once per day. A deployment without this
  * module records no usage and its health surface reports the worker as off.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.usage {
     requires build.jenesis.repository.settings;

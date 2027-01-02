@@ -4,10 +4,6 @@
  * into the Jenesis module layout through the {@code ModuleView} bridge, one way only; the {@code WalkConsumer}
  * {@code ModuleViewRebuild} re-derives that view from the store, so an interrupted cross-publish is repairable.
  * {@code maven-metadata.xml} is computed here under an opt-in setting.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.format.maven {
     requires build.jenesis.repository.format;

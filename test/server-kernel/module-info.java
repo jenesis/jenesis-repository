@@ -6,10 +6,7 @@
  * <p>In-process throughout - a real filesystem store under a {@code @TempDir}, no server started, no container.
  * What a booted deployment does with these parts is asserted where the deployment is composed.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.server.kernel
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.server.kernel.contract.test {
     requires build.jenesis.repository.server.kernel;

@@ -9,10 +9,7 @@
  * the state every provider SPI here documents as its default - {@code none()}, {@code disabled()}, empty. A suite
  * that asserts which providers a module path yields belongs beside those providers, not here.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.compliance
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.compliance.spi.test {
     requires build.jenesis.repository.compliance;

@@ -5,10 +5,6 @@
  * consumed through the OSV.dev API that serves it, filtered to its {@code MAL-} records, each flagged malicious, and
  * composed with every other enabled feed, de-duplicated. It publishes what it changed from OSV's change lists, kept in
  * its own signal space ({@code OpenSsfStorageNamespace}).
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.compliance.openssf {
     requires build.jenesis.repository.compliance;

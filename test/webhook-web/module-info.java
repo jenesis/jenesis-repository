@@ -8,11 +8,8 @@
  * level; here the controller contract - idempotent recovery, history-preserving, clean misses - is proven in
  * isolation.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.webhook.web
  * @jenesis.attach org.mockito
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.webhook.web.test {
     requires build.jenesis.repository.metadata.store;

@@ -2,10 +2,6 @@
  * The npm registry format as a plugin module: a {@link build.jenesis.repository.format.RepositoryFormat} for
  * {@code /npm/...}, storing each published version and tarball and maintaining the packument on publish, with Jackson
  * for the documents and Commons Compress for a tarball's {@code package/package.json}.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.format.npm {
     requires build.jenesis.repository.format;

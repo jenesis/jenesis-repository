@@ -9,10 +9,6 @@
  * <p>A <strong>support module, not an SPI contract module</strong>: it carries {@code java.net.http} and the store, so
  * no module may {@code requires transitive} it; the implementation that fetches depends on it, never the seam that
  * declares.
- *
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
- * @jenesis.release 25
  */
 module build.jenesis.repository.feed {
     requires build.jenesis.repository.net.http;

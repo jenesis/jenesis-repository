@@ -6,10 +6,7 @@
  * {@link build.jenesis.repository.observation.ObservabilityReport} view, exercised without the server, Micrometer or
  * any network. The limiter's metering behaviour itself is covered by the server test module.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.ratelimit
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.ratelimit.test {
     requires build.jenesis.repository.ratelimit;

@@ -5,10 +5,7 @@
  * {@code Character.digit(c, 16)} shortcut would silently admit a Unicode/fullwidth digit into the key-space. A pure
  * java.base + JUnit + AssertJ module, so it always runs.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.cache.storage
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.cache.storage.spi.test {
     requires build.jenesis.repository.cache.storage;

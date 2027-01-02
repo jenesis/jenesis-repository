@@ -4,10 +4,7 @@
  * how the count folds every version into per-category and per-SPDX-id counts, each version once, and is read back as
  * a stored report in each of its states.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.compliance.inventory
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.compliance.inventory.test {
     requires build.jenesis.repository.compliance.inventory;

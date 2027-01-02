@@ -5,10 +5,6 @@
  * upstream sparse-index registry (crates.io by default), an {@link build.jenesis.repository.format.ArtifactLayout} for
  * the {@code "crates.io"} ecosystem, and a {@link build.jenesis.repository.format.RepositoryImporter} for a Nexus or
  * Artifactory {@code cargo} registry.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.format.cargo {
     requires build.jenesis.repository.format;

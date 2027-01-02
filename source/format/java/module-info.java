@@ -4,10 +4,6 @@
  * ({@link build.jenesis.repository.format.java.bridge}) - the {@code ModuleView} contract by which the Maven layout
  * hands a modular jar to the Jenesis layout - exported only to those two modules, off the public
  * {@code RepositoryFormat} SPI.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.format.java {
     requires transitive build.jenesis.repository.store;

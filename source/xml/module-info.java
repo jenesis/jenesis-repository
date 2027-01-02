@@ -4,10 +4,6 @@
  *
  * <p>A module of its own because the readers live in formats, inspectors, an importer and the dependency parser, none
  * of which may require another, and every one of them needs the same hardening and the same silent error handler.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.xml {
     requires transitive java.xml;

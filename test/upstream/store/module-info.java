@@ -4,10 +4,7 @@
  * refused for a host no installed issuer serves, and a fetch failed - never sent bare - when an issue fails. The
  * issuer is a counting fake provided here, so the suite reaches no cloud.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.upstream.store
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.upstream.store.test {
     requires build.jenesis.repository.upstream;

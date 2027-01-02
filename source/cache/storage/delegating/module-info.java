@@ -4,10 +4,6 @@
  * selects one. It is a factory rather than a discovered provider because nothing could replace it: a second provider
  * under another name was never chosen and one under the same name was refused as a duplicate. It depends on no cloud SDK: the SDK wiring lives once, in the
  * store backends.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.cache.storage.delegating {
     requires build.jenesis.repository.scope;

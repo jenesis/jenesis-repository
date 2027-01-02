@@ -5,10 +5,6 @@
  * {@link build.jenesis.repository.events.EventPublicationObserver}, so every sink sees them. The fan-out
  * ({@link build.jenesis.repository.events.EventSink#emit}) lives here in the SPI home, so a producer reaches every
  * installed sink through one static, a no-op with none. Emission is best-effort and carries metadata, never a body.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.events {
     requires transitive build.jenesis.repository.store;

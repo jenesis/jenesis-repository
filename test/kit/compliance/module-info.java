@@ -29,10 +29,6 @@
  * {@code test/compliance/contract} fails the build on either. The checks throw plain {@link AssertionError}, so the
  * module reads the compliance and store SPIs, the licence marker and the JDK's own server and nothing else - no
  * JUnit, no assertion library - and the {@code @Test} bodies stay under {@code test/**}.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.compliance.testkit {
     // Test support only; nothing here ships.

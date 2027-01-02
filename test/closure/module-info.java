@@ -6,10 +6,7 @@
  * that cannot resolve recorded as a cut. The declared dependents the pass keeps are read through the query the module
  * provides. The pass's setting and its default are asked of the catalogue.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.closure
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.closure.test {
     requires build.jenesis.repository.closure;

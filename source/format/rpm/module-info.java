@@ -6,10 +6,6 @@
  * {@link build.jenesis.repository.format.ArtifactLayout} declaring the {@code "RPM"} ecosystem, and a
  * {@link build.jenesis.repository.format.RepositoryImporter} streaming a {@code yum} repository in. The RPM header is
  * read directly; Bouncy Castle signs {@code repomd.xml}.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.format.rpm {
     requires build.jenesis.repository.format;

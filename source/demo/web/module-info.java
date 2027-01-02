@@ -12,10 +12,6 @@
  * listed exactly as a client's would be; a setting is changed through the settings editor every surface uses. The
  * packages are generated in memory and the vulnerable versions fetched on demand, so the module carries no payload
  * and needs the network for its proxy half; offline, the hosted half still loads and the run says what stayed empty.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.demo.web {
     requires build.jenesis.repository.demo;

@@ -16,10 +16,7 @@
  * framework - everything runs through the store SPI, with a minimal self-contained format supplying the coordinate
  * layout, discovered through the inventory's {@code ServiceLoader}.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.inventory
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.inventory.test {
     requires build.jenesis.repository.scope;

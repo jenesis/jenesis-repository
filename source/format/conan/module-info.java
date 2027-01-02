@@ -7,10 +7,6 @@
  * {@code conan} registry by replaying each file through its own {@code PUT}. The protocol exposes only a
  * {@code search}, no walkable index, so {@code ProxyFormat.enumerate} keeps its empty default and an index-source
  * migration imports nothing.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.format.conan {
     requires build.jenesis.repository.format;

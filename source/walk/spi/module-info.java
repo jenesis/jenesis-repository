@@ -32,10 +32,6 @@
  * so a format or console lists and screens in one call and cannot page a container and then forget the withhold
  * screen. It decides nothing itself - the disclosure verdict stays the store seam's - and it lives here because the
  * store SPI must not depend on the traversal primitives it is built from.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.walk {
     requires transitive build.jenesis.repository.store;

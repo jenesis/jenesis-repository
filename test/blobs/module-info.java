@@ -6,10 +6,7 @@
  * no server, no format, no container - and because the property it guards belongs to the primitive rather than to
  * any one of the four formats that provision a signing key through it.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.blobs
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.blobs.test {
     requires build.jenesis.repository.blobs;

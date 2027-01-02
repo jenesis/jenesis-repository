@@ -6,10 +6,6 @@
  * never a scan. A half that cannot answer says so in the answer - the declared index not installed, or not built yet -
  * and with this module absent the server carries no dependents route. Open so Spring can reflect over the controllers
  * and their configuration.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.dependents.web {
     exports build.jenesis.repository.dependents.web;

@@ -6,10 +6,6 @@
  * repository: sweeping and planning cleanups, reading and setting retention, and pinning versions against retention.
  * Without a retention module the cleanup and retention endpoints answer {@code 501}. Open so Spring can reflect over
  * the controller.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.cleanup.web {
     exports build.jenesis.repository.cleanup.web;

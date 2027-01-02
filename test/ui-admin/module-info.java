@@ -5,10 +5,7 @@
  * <p>Nothing here boots a server or drives a browser - those suites live where the placement rule puts them -
  * so every claim below answers in the quickest lane.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.ui.admin
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.ui.admin.test {
     requires build.jenesis.repository.ui.admin;

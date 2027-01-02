@@ -7,10 +7,6 @@
  * <p>A surface that renders or validates a definition - the settings store, the configuration API, the redirect modules
  * - does not require the router and what lies behind it. The router requires this module; nothing here requires the
  * router.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.definitions {
     requires transitive build.jenesis.repository.store;

@@ -6,10 +6,6 @@
  * job's state is a small document in the repository's store, so it survives a restart and resumes; the credential is
  * held in memory only. {@code POST /api/repository/export?repo=} starts a job and
  * {@code GET /api/repository/export/{id}?repo=} reads it.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.export {
     requires build.jenesis.repository.export.http;

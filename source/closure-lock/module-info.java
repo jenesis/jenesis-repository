@@ -3,10 +3,6 @@
  * tarball, which npm honours when the package is installed as a dependency, and a {@code Cargo.lock} inside a crate.
  * Each package the lock pins is placed by the closure pass in the repositories of its walk, as a carried bill's are,
  * before any bill the release carries and the resolvers. Nothing is fetched.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.closure.lock {
     requires build.jenesis.repository.closure.spi;

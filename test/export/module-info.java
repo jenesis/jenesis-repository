@@ -5,10 +5,7 @@
  * repository's published content, watched through its stored state from the API and the console screen alike.
  * In-process throughout - the JDK's own HTTP server on a loopback port, no container and no registry.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.export.web
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.export.test {
     requires build.jenesis.repository.export;

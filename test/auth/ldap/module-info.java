@@ -5,10 +5,7 @@
  * and audited, and the console role a group's grant confers reaching its members. The directory itself is a fake
  * here; the real bind against an OpenLDAP server is proved by a container suite.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.auth.ldap
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.auth.ldap.test {
     requires build.jenesis.repository.auth.ldap;

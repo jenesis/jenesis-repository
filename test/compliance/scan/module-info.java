@@ -3,10 +3,7 @@
  * what it asks the live feeds about, and what it reports; and the refresh pass telling a mirroring feed the
  * ecosystems of the repositories naming it.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.compliance.scan
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.compliance.scan.test {
     requires build.jenesis.repository.closure.spi;

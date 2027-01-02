@@ -7,10 +7,6 @@
  * {@link build.jenesis.repository.upstream.UpstreamCredentialSource}. Every route is under {@code /api/} and gated
  * {@code manage:read}/{@code manage:write} by the security chain, operator tenant only. Open so Spring can reflect over
  * the controller.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.config.web {
     exports build.jenesis.repository.config.web;

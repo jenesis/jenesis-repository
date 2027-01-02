@@ -4,9 +4,6 @@
  * once with {@code JENREPO_STORE}. Open for Spring's reflection; its package is exported so the server is embeddable
  * and testable.
  *
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
- * @jenesis.release 25
  * @jenesis.exclude spring.boot.starter.jetty org.apache.tomcat.embed/tomcat-embed-el
  */
 open module build.jenesis.repository.cache.server {

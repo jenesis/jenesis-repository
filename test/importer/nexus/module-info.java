@@ -5,10 +5,7 @@
  * download lazily, sends basic credentials as an {@code Authorization} header, and surfaces a failed listing as an
  * {@code IOException}.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.importer.nexus
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.importer.nexus.test {
     requires build.jenesis.repository.importer.nexus;

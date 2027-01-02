@@ -7,10 +7,6 @@
  * the addresses it checked; Jetty resolves through a {@code SocketAddressResolver} this module supplies, which keeps an
  * admitted host on public addresses. And the JDK client announces the runtime in every {@code User-Agent}, which helps
  * only an attacker.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.net.http {
     requires transitive java.net.http;

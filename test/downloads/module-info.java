@@ -17,10 +17,7 @@
  * track-downloads} gate setting, discovered as a {@link build.jenesis.repository.settings.SettingsContributor}. No
  * network and no framework.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.downloads
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.downloads.test {
     requires build.jenesis.repository.downloads;

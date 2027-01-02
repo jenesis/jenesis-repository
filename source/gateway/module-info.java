@@ -5,10 +5,6 @@
  * module's discovered {@code ComplianceScreen}; this module consumes its {@code QuarantineLog} for the
  * proxy-path audit. Reviewing a hold is the gate's own - {@code GatedRepository} lives there with the
  * {@code HoldLifecycle} primitive it is a facade over.
- *
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
- * @jenesis.release 25
  */
 module build.jenesis.repository.gateway {
     requires build.jenesis.repository.server;

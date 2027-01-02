@@ -9,10 +9,6 @@
  * ({@code jenrepo.terraform.git-hosts}) held to its first fetch's digest; an importer moves modules and providers off
  * another registry. Discovery, {@code /.well-known/terraform.json}, is outside every format's prefix and served
  * elsewhere.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.format.terraform {
     requires build.jenesis.repository.format;

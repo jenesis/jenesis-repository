@@ -7,13 +7,10 @@
  * build.jenesis.repository.observation.ObservabilityReport} view - exercised without the server, Micrometer or any
  * network through a stub upstream fetcher. The caches' proxying behaviour itself is covered by the server test module.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.proxy
  * @jenesis.alias wiremock.core org.wiremock/wiremock-core
  * @jenesis.alias wiremock.jetty org.wiremock/wiremock-jetty
  * @jenesis.alias wiremock.httpclient org.wiremock/wiremock-httpclient-apache5
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.proxy.test {
     requires build.jenesis.repository.proxy;

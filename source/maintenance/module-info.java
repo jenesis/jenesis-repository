@@ -3,10 +3,6 @@
  * repositories and the per-repository and per-tenant context the server's scheduler hands it, beside the per-module
  * storage manifest ({@code StorageNamespace}) and the explicit, dry-run-first operator purge over it
  * ({@code StorageNamespaces}).
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.maintenance {
     requires transitive build.jenesis.repository.store;

@@ -4,10 +4,6 @@
  * version's document at most once per {@code download-flush-interval}, with the last download's instant - the signal
  * the {@code not-downloaded-for} retention criterion evicts by. Without this module no downloads are recorded and that
  * criterion falls back to publish age.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.downloads {
     requires build.jenesis.repository.inventory;

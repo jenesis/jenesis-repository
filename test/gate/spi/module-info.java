@@ -5,10 +5,7 @@
  *
  * <p>What a screening implementation does with those contracts is asserted beside it.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.gate.spi
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.gate.contract.test {
     requires build.jenesis.repository.gate.spi;

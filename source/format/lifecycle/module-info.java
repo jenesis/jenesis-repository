@@ -4,10 +4,6 @@
  * native signal (npm's {@code deprecated} string, Cargo's {@code yanked} boolean); the operator endpoint writes and
  * clears it through the same key convention this module owns. Pure JDK over the store SPI, so a format can require it
  * without a peer format or the server.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.format.lifecycle {
     requires build.jenesis.repository.store;

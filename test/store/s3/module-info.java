@@ -10,14 +10,11 @@
  * checkout without Docker still builds green. The tests require the SDK themselves, so they exclude the two Netty
  * codecs its module excludes, for the reason that module gives.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.store.s3
  * @jenesis.exclude software.amazon.awssdk.services.s3 io.netty/netty-codec-marshalling io.netty/netty-codec-protobuf
  * @jenesis.alias wiremock.core org.wiremock/wiremock-core
  * @jenesis.alias wiremock.jetty org.wiremock/wiremock-jetty
  * @jenesis.alias wiremock.httpclient org.wiremock/wiremock-httpclient-apache5
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.store.s3.test {
     requires build.jenesis.repository.store.s3;

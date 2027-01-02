@@ -8,10 +8,7 @@
  * discovered through {@code ServiceLoader} places the coordinates; the index is a stand-in, since the real one is
  * tested beside it.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.search.service
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.search.service.test {
     requires build.jenesis.repository.search;

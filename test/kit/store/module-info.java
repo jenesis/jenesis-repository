@@ -36,10 +36,6 @@
  * both this repository's and the downstream distribution's test modules can require it rather than each
  * hand-rolling a bespoke throwing decorator. The classes are test doubles, and the one service it provides is a JUnit
  * extension, so the module is inert on a runtime graph.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.store.testkit {
     requires transitive build.jenesis.repository.store;

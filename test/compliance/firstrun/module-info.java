@@ -4,10 +4,7 @@
  * names the webhook dials. The graph carries the feeds and the webhook module the free image carries, and the
  * scheduled scan, whose known-exploited dials stay out of a catalogue that has no known-exploited source.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.settings
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.compliance.firstrun.test {
     requires build.jenesis.repository.settings;

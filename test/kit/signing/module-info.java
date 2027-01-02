@@ -12,11 +12,8 @@
  * move for the same reason, and this sits beside it rather than inside it because the two need different halves
  * of BouncyCastle and are wanted by different suites.
  *
- * @jenesis.release 25
  * @jenesis.alias org.bouncycastle.pkix org.bouncycastle/bcpkix-jdk18on
  * @jenesis.alias org.bouncycastle.provider org.bouncycastle/bcprov-jdk18on
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.signing.testkit {
     // Test support only; nothing here ships.

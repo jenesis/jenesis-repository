@@ -8,10 +8,6 @@
  * index current; and {@code signal-refresh} draws a mirroring signal source's snapshot so its query path renders rather
  * than fetches. Beside them, the walk consumer {@code advised-name} records the name the advisory databases know a
  * cached copy by where its screen did not. Without this module there are no scan gauges and no retroactive holds.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.compliance.scan {
     requires build.jenesis.repository.maintenance;

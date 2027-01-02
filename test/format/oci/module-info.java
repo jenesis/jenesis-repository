@@ -8,10 +8,7 @@
  * per-manifest media-type sidecar a digest-only image is reachable through, and through an image index - and the
  * end-to-end proof that a pushed image survives two collection passes with its layers intact.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.format.oci
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.format.oci.test {
     requires build.jenesis.repository.format.oci;

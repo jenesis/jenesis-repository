@@ -5,10 +5,6 @@
  * with an {@link build.jenesis.repository.format.ArtifactLayout} declaring the {@code "CocoaPods"} ecosystem. It
  * proxies an upstream CDN, rewriting an http-zip {@code source} through this registry, and imports a {@code cocoapods}
  * repository through its own publish path.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.format.cocoapods {
     requires build.jenesis.repository.format;

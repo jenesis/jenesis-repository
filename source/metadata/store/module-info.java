@@ -8,10 +8,6 @@
  * {@link build.jenesis.repository.observation.ObservabilitySource}
  * ({@link build.jenesis.repository.metadata.store.MetadataObservability}). With this module absent the metadata SPI
  * resolves to nothing and a consumer degrades.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.metadata.store {
     requires build.jenesis.repository.metadata;

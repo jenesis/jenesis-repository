@@ -7,8 +7,6 @@
  *
  * <p>The module is test support, not a production registry: it is {@code java.base}-only, owns no service lifecycle,
  * and performs no discovery unless a test explicitly supplies a source tree or provider collection.
- *
- * @jenesis.release 25
  */
 module build.jenesis.repository.contract.testkit {
     exports build.jenesis.repository.contract.testkit;

@@ -6,11 +6,8 @@
  * the mechanism and its settings. Pure in-JVM over a real {@code Documents} store; nothing external, so it always
  * runs.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.auth.keylogin
  * @jenesis.attach org.mockito
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.auth.keylogin.test {
     requires build.jenesis.repository.ui;

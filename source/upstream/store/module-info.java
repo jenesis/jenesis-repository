@@ -5,10 +5,6 @@
  * snapshot. Without this module (or another credential source) a deployment proxies public upstreams only. The
  * document is deployment-global, since an upstream credential serves the deployment's outbound fetches rather than one
  * tenant's data.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.upstream.store {
     requires build.jenesis.repository.scope;

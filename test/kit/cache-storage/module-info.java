@@ -15,10 +15,6 @@
  * lives under {@code test/cache/storage/contract}, exactly as the store splits {@code source/store/testkit} from
  * {@code test/store/contract}. A failed check is a plain {@link java.lang.AssertionError} naming the backend, the
  * property and the expectation, so the module needs nothing beyond {@code java.base} and the cache-storage SPI.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.cache.storage.testkit {
     requires build.jenesis.repository.store;

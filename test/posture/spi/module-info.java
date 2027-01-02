@@ -8,10 +8,7 @@
  * {@link build.jenesis.repository.posture.SecurityPosture} seeder's real-key conditions (each seed fires on its actual
  * {@code jenrepo.*} key and stays silent on the secure default).
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.posture
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.posture.test {
     requires build.jenesis.repository.posture;

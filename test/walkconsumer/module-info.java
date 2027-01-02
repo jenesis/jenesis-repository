@@ -20,10 +20,7 @@
  * durable index, a stride-durable batching index, and a pass-end snapshot rebuilder - each a minimal but real
  * implementation, because a crash check against a consumer that never writes proves nothing.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.walk.testkit
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.walk.contract.test {
     requires build.jenesis.repository.walk;

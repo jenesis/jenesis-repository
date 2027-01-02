@@ -28,12 +28,9 @@
  * the ecosystem run carries. The jetty half is not optional: WireMock 4 splits the
  * {@code HttpServerFactory} out of the core artifact and registers it as a {@code ServiceLoader} extension.
  *
- * @jenesis.release 25
  * @jenesis.alias wiremock.core org.wiremock/wiremock-core
  * @jenesis.alias wiremock.jetty org.wiremock/wiremock-jetty
  * @jenesis.alias wiremock.httpclient org.wiremock/wiremock-httpclient-apache5
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.gateway.testkit {
     // Test support only; nothing here ships, and nothing here provides a service. It cannot be

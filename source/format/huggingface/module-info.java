@@ -5,10 +5,6 @@
  * revision's stored file list - and an {@link build.jenesis.repository.format.ArtifactLayout} declaring the
  * {@code "Hugging Face"} ecosystem. It proxies an upstream Hub and imports a {@code huggingfaceml} registry by
  * replaying each file through its own {@code PUT}.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.format.huggingface {
     requires build.jenesis.repository.format;

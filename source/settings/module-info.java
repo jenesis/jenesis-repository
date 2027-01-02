@@ -3,10 +3,6 @@
  * contribute its settings to the deployment's catalogue, kept light so any module can describe its settings, and the
  * console, API and CLI list exactly what is installed. It also carries the posture advisor for the core's
  * tenant-overridable gate dials, {@link build.jenesis.repository.settings.TenantPosture}.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.settings {
     requires build.jenesis.repository.scope;

@@ -7,10 +7,6 @@
  * A module of its own, since a format module may require only its SPI and the console may not pull a format in -
  * {@code java.base} plus the pinned {@code org.apache.commons.fileupload2.core} boundary parser, so requiring it costs
  * a caller nothing.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.multipart {
     requires org.apache.commons.fileupload2.core;

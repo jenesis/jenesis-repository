@@ -9,10 +9,7 @@
  * handlers which answer "not installed" without them reach their real paths here; the Maven format places the
  * ecosystem the maintenance suite records its releases under.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.search.web
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.web.test {
     requires build.jenesis.repository.web.testkit;

@@ -12,10 +12,6 @@
  *
  * <p>The publish is a multipart {@code PUT} through the shared bounded multipart reader, and the {@code checksum} a
  * client verifies is the SHA-256 the store computed.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.format.swift {
     requires build.jenesis.repository.format;

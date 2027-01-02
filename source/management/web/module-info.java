@@ -9,10 +9,6 @@
  * {@link build.jenesis.repository.maintenance.StorageNamespaces}. Every route is gated
  * {@code manage:read}/{@code manage:write} by the security chain (the token routes authenticate their own callers);
  * without the rate-limit or audit module those endpoints answer {@code 501}. Open for Spring's reflection.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.management.web {
     exports build.jenesis.repository.management.web;

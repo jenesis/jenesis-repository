@@ -20,10 +20,6 @@
  * and not this. This module's name is load-bearing: its settings contributors' dials are stored under
  * {@code config/settings/build.jenesis.repository.gate.json} and its namespace declaration is the manifest entry of
  * that name, so a rename would strand both on every deployment.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.gate {
     requires build.jenesis.repository.gate.spi;

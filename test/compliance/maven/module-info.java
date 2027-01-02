@@ -3,10 +3,7 @@
  * a POM's own description, and an image manifest's description and authors annotations. In process, with no network or
  * container.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.compliance.oci
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.compliance.maven.test {
     requires build.jenesis.repository.compliance.maven;

@@ -13,10 +13,6 @@
  * chart's metadata, including {@code deprecated}, is read from the {@code Chart.yaml} inside the archive with
  * SnakeYAML's {@code SafeConstructor}. It is also an {@link build.jenesis.repository.format.ArtifactLayout} for the
  * {@code "Helm"} ecosystem and a {@link build.jenesis.repository.format.RepositoryImporter}.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.format.helm {
     requires build.jenesis.repository.format;

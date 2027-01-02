@@ -3,11 +3,6 @@
  * and {@code docker pull} over the content-addressed store, whose {@code blobs/<hex>} is exactly an OCI blob's
  * {@code sha256} digest. A {@code DELETE} removes a version through the cleanup SPI. Discovered through
  * {@code provides}.
- *
- * @jenesis.release 25
- *
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.format.oci {
     requires build.jenesis.repository.format;

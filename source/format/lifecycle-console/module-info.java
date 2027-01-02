@@ -6,10 +6,6 @@
  * carries no page for it. The page calls {@code LifecycleMarks} in process - the service {@code /api/lifecycle}
  * answers from - so the two surfaces refuse the same repositories, disclose the same marks and audit a change under
  * the same name.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.format.lifecycle.console {
     requires build.jenesis.repository.ui;

@@ -5,10 +5,7 @@
  * skips folder entries, reports the repository's single ecosystem format for every asset with one terminal checkpoint,
  * streams a download lazily, sends basic credentials, and surfaces a failed listing as an {@code IOException}.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.importer.artifactory
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.importer.artifactory.test {
     requires build.jenesis.repository.importer.artifactory;

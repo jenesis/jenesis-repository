@@ -11,10 +11,6 @@
  * error dispatch unhandled is answered by {@code ProblemErrorController} over {@code ReferencedErrorAttributes} - an
  * RFC 9457 problem document for a program, the console's error page for a browser - with the reference and nothing
  * of the failure's insides.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.failure {
     requires org.slf4j;

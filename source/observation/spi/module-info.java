@@ -11,8 +11,6 @@
  * <p>{@code java.base}-only and registry-free, so every SPI can require it without Micrometer or Spring; the
  * distribution bridges the {@link build.jenesis.repository.observation.ObservabilityReport} onto Actuator, the console
  * and the reference docs.
- *
- * @jenesis.release 25
  */
 module build.jenesis.repository.observation {
     exports build.jenesis.repository.observation;

@@ -8,10 +8,6 @@
  * the interceptor chain once and lets the claiming format lay out what is accepted, so the screen is no way around the
  * compliance gate. The body is streamed through the shared bounded multipart reader, since no application in this
  * product runs a {@code MultipartResolver}.
- *
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
- * @jenesis.release 25
  */
 module build.jenesis.repository.deploy.web {
     requires build.jenesis.repository.ui;

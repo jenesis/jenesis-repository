@@ -9,10 +9,7 @@
  * {@code NoEgress} name-resolution tripwire, which refuses and records every non-local lookup so the contract's
  * "nothing is fetched" check measures rather than assumes.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.closure.testkit
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.closure.contract.test {
     requires build.jenesis.repository.blobs;

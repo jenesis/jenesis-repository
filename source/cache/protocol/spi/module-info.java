@@ -7,10 +7,6 @@
  * or cache, so it can be driven by calling it, and the serving - one read and one store, the metering, the refusals -
  * stays in the one place every protocol funnels into. Beyond {@code java.base} it uses only the shared
  * {@code Providers}/{@code Features} resolution.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.cache.protocol {
     requires build.jenesis.repository.store;

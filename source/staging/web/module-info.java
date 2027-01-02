@@ -2,10 +2,6 @@
  * The staging HTTP surface, contributed through {@link build.jenesis.repository.server.kernel.ServerModuleProvider}: a
  * thin adapter over the {@link build.jenesis.repository.staging.Staging} lifecycle, resolved per tenant and repository
  * through {@code Repositories}. Open so Spring can reflect over the controller and its configuration.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.staging.web {
     exports build.jenesis.repository.staging.web;

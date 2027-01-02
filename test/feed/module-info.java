@@ -7,10 +7,7 @@
  * snapshot, the compare-and-set arbitration of two racing refreshers, and the read-path guarantee that rendering a
  * stored snapshot reaches no transport at all.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.feed
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.feed.test {
     requires build.jenesis.repository.feed;

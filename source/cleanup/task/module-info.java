@@ -9,10 +9,6 @@
  * {@code retention} entry; the collector is the discovered
  * {@code build.jenesis.repository.gc.GarbageCollectorProvider}, and with none resolved retention evicts but nothing is
  * reclaimed. Job records are small JSON read with Jackson.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.cleanup.task {
     requires build.jenesis.repository.cleanup;

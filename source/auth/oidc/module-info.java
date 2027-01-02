@@ -8,10 +8,7 @@
  * and cannot express a second factor, a step-up or a central revocation; where an issuer is available, this is the
  * better choice.
  *
- * @jenesis.release 25
  * @jenesis.exclude spring.security.oauth2.client com.nimbusds/oauth2-oidc-sdk
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.auth.oidc {
     exports build.jenesis.repository.auth.oidc to build.jenesis.repository.auth.oidc.test;

@@ -5,10 +5,7 @@
  * ledger's store brings a hold observer onto the graph, and the gate's own suite asserts which hold kinds its graph
  * does not carry.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.gate
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.gate.reported.test {
     requires build.jenesis.repository.gate.spi;

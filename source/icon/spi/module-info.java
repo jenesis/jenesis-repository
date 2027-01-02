@@ -12,8 +12,6 @@
  * <p>A brand mark lives in the module that contributes it, with its source and licence beside it. This module holds
  * only the two documents that belong to no contributor - the neutral fallback and the generated scheme - both original
  * CC0 line glyphs drawn for this project.
- *
- * @jenesis.release 25
  */
 module build.jenesis.repository.icon {
     exports build.jenesis.repository.icon;

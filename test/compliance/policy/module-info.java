@@ -7,10 +7,7 @@
  * the whole expression pipeline (parse, sandboxed evaluate, verdict) is pinned down before it is discovered onto the
  * gate.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.compliance.policy
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.compliance.policy.test {
     requires build.jenesis.repository.compliance.policy;

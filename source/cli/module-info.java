@@ -6,11 +6,8 @@
  * <p>{@code Cli} is its launcher: the client ships as that launcher's jar to the machine an operator or a CI job runs
  * it from, never inside a server's image.
  *
- * @jenesis.release 25
  * @jenesis.main build.jenesis.repository.cli.Cli
- * @jenesis.bom pin-repository.properties
  * @jenesis.bom launcher/pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.cli {
     requires build.jenesis.repository.net.http;

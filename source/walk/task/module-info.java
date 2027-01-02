@@ -6,10 +6,6 @@
  * enabled late rebuilds its view with no re-publish. With no walk implementation nothing schedules, and with no
  * consumer nothing is enumerated; the capability surfaces say so. On by default ({@code rebuild=false} switches it
  * off), since without consumers it is a no-op.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.walk.task {
     requires build.jenesis.repository.inventory;

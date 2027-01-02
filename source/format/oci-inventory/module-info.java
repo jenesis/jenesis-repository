@@ -7,10 +7,6 @@
  * {@code oci/<name>/tags/<tag>} holding {@code sha256:<hex>}). The manifest's own digests come from the
  * {@code BlobReferences} seam at call time, so this module needs no JSON parser. Its tagged images reach the shared
  * inventory back-fill through {@code BlobLayout.describePointer}.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.format.oci.inventory {
     requires build.jenesis.repository.format;

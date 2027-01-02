@@ -3,10 +3,7 @@
  * and listed under their id, promotion publishes every one through its own format (a staged module jar gaining its
  * module view) and is terminal, dropping discards, and the sealed transitions are rejected.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.staging.store
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.staging.store.test {
     requires build.jenesis.repository.metadata.store;

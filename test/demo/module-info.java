@@ -8,10 +8,7 @@
  * the Maven inspector so the deny list can name the held library's coordinate; the gate so a publish is screened at
  * all; and the OSV module so the feed the demo switches on is a setting the catalogue holds.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.demo.web
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.demo.test {
     requires build.jenesis.repository.demo;

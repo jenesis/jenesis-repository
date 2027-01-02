@@ -5,10 +5,6 @@
  * {@link build.jenesis.repository.audit.AuditTrail}, resolved per tenant through {@code Repositories}, every route
  * under {@code /api/} and gated {@code manage:read}/{@code manage:write} by the security chain. Without it,
  * {@code /api/lifecycle} is a {@code 404}. Open so Spring can reflect over the controller.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.format.lifecycle.web {
     // The service the API answers from, for the console page that answers from it too.

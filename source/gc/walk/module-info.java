@@ -6,10 +6,6 @@
  * <p>The pointer roots it hands the collector are {@code publish} plus what each installed format lends; a deployment
  * that keeps a durable record of the ecosystems it has seen contributes a {@code GcRoots} that can also refuse, for
  * content a format stored that this deployment does not install, where a plain union would delete a live blob.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.gc.walk {
     requires build.jenesis.repository.settings;

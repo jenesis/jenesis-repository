@@ -9,12 +9,9 @@
  * <p>It also reads the command-line client's help registry, to hold its headings to the console's groups and topics:
  * the client may not require the console, so the test that compares the two lives where both can be seen.
  *
- * @jenesis.release 25
  * @jenesis.exclude spring.security.oauth2.client com.nimbusds/oauth2-oidc-sdk
  * @jenesis.test build.jenesis.repository.ui
  * @jenesis.attach org.mockito
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.ui.test {
     requires build.jenesis.repository.ui;

@@ -19,10 +19,7 @@
  * misbehaving one was reached - the observable difference between containment and propagation. The duplicate-name
  * refusal needs a module graph that really declares a clash and lives in {@code test/events-discovery}.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.events
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.events.test {
     requires build.jenesis.repository.events;

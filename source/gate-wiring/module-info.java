@@ -4,10 +4,6 @@
  * already has - the live configuration, the advisory feeds, the maintainer-health source, the meter registry - as one
  * binding the server layers into the store it builds, and retires the binding when the context closes, so the next
  * context in the same JVM starts clean. With this module absent nothing arms the screen and a publish is not screened.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.gate.wiring {
     requires build.jenesis.repository.gate;

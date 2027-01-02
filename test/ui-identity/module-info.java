@@ -4,10 +4,7 @@
  *
  * <p>In process against the code under test, so it answers in the quickest lane.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.ui.identity
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.ui.identity.test {
     requires build.jenesis.repository.ui.identity;

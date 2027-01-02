@@ -6,10 +6,6 @@
  * {@code manage:write}, audited). The background {@link build.jenesis.repository.webhook.WebhookDeliveryTask} does the
  * delivering, so a retry never re-sends to an endpoint that already took the event. Open so Spring can reflect over the
  * controller and its configuration.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.webhook.web {
     exports build.jenesis.repository.webhook.web;

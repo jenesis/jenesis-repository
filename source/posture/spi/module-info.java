@@ -12,8 +12,6 @@
  * SPI can require it without Spring. The distribution collects one
  * {@link build.jenesis.repository.posture.PostureReport}, logs its deployment-wide advisories at boot and serves the
  * same list on the console and the admin API.
- *
- * @jenesis.release 25
  */
 module build.jenesis.repository.posture {
     // The observation module owns Contributions, the containment every collected report shares.

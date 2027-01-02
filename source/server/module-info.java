@@ -26,13 +26,8 @@
  * module's copy is masked by its siblings' and the build stays green - which is exactly the misreading that lets
  * a redundant-looking line survive unexamined. All five have to go before the failure appears.
  *
- * @jenesis.release 25
  * @jenesis.alias hdrhistogram org.hdrhistogram/HdrHistogram
  * @jenesis.exclude spring.boot.starter.jetty org.apache.tomcat.embed/tomcat-embed-el
- *
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
- *
  */
 open module build.jenesis.repository.server {
     requires build.jenesis.repository.net.http;

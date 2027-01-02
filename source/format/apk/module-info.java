@@ -6,10 +6,6 @@
  * own {@code .PKGINFO}. It also declares the {@code "Alpine"} ecosystem as an
  * {@link build.jenesis.repository.format.ArtifactLayout}, follows coordinates through {@code BlobLayout}, proxies an
  * upstream Alpine repository and imports one.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.format.apk {
     requires build.jenesis.repository.format;

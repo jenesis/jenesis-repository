@@ -4,10 +4,7 @@
  * throw, and the write policy is the protocol's statement about its own address space. A pure java.base + JUnit +
  * AssertJ module, so it always runs.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.cache.protocol
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.cache.protocol.spi.test {
     requires build.jenesis.repository.cache.protocol;

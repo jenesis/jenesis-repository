@@ -4,10 +4,6 @@
  * <p>It registers its own screen and menu entry through {@code ConsoleModuleProvider}, and calls the export module's
  * {@code Exports} in process - the code the API answers from - so the console and the API cannot disagree about which
  * URL is refused or what a job has done.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.export.web {
     requires build.jenesis.repository.ui;

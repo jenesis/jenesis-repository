@@ -8,10 +8,6 @@
  *
  * <p>Issued keys are administered through one implementation reached by the {@code /api/keylogin} routes (held to a
  * manage key of the operator tenant), the CLI's {@code keylogin} commands and the console's login keys screen.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.auth.keylogin {
     requires build.jenesis.repository.ui;

@@ -32,11 +32,8 @@
  * to resolve on its own, a new test module drifts to whatever JUnit and AssertJ happen to be newest while every
  * sibling runs 6.0.3 / 3.27.7.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.format.oci.inventory
  * @jenesis.alias aircompressor io.airlift/aircompressor-v3
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.format.contract.ecosystem.test {
     // The contract itself, and the census ratchet - both shared kits, consumed rather than copied.

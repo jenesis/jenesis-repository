@@ -5,14 +5,11 @@
  * consumable by its Maven coordinate, off one content-addressed blob. The {@code jdk.httpserver} requirement backs
  * the in-test fake Nexus and Artifactory upstreams the import tests drive, not the repository server itself.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.server
  * @jenesis.alias wiremock.core org.wiremock/wiremock-core
  * @jenesis.alias wiremock.jetty org.wiremock/wiremock-jetty
  * @jenesis.alias wiremock.httpclient org.wiremock/wiremock-httpclient-apache5
  * @jenesis.attach org.mockito
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.test {
     requires build.jenesis.repository.scope;

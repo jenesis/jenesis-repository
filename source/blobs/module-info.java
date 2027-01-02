@@ -10,10 +10,6 @@
  * {@link build.jenesis.repository.blobs.OutboundTargets}, the screen a leg owes the <em>outbound</em> URL it then
  * fetches.
  * Pure JDK beyond the format and store SPIs and the shared settings guard the outbound screen delegates to.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.blobs {
     // ProxyRelay's enumeration refusal says in the log which upstream target could not be asked and how, beside the

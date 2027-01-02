@@ -5,10 +5,6 @@
  *
  * <p>No JUnit and no assertion library, and nothing but the servlet API: the class is a fixture, nothing here
  * provides a service, and the module is inert on a runtime graph.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.servlet.testkit {
     requires transitive jakarta.servlet;

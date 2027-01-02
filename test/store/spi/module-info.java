@@ -13,10 +13,7 @@
  * {@link build.jenesis.repository.store.PublishInterceptor} screens (verdict routing and the withhold read side)
  * and the contained after-commit {@link build.jenesis.repository.store.PublicationObserver} observers.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.store
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.store.test {
     requires build.jenesis.repository.scope;

@@ -4,10 +4,7 @@
  * ignores whatever order the parts arrive in, and - the bound that did not exist before - that a form field over
  * the field limit yields no value at all rather than a truncated one.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.multipart
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.multipart.test {
     requires build.jenesis.repository.multipart;

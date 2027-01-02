@@ -3,10 +3,6 @@
  * credentials, repositories, cache projects, settings, tenants. Spring-free; the request-scoped concerns
  * ({@code CurrentTenant}, {@code ConsoleActor}) are interfaces the binding surface implements. Open so a view technology
  * may read its record accessors.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.ui.store {
     requires build.jenesis.repository.ui;

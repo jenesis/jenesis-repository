@@ -3,10 +3,7 @@
  * repoint: a coordinate's health round-trips with every field, a stale refresh never rolls it backwards, the sweep
  * populates the ledger and stamps its freshness while an unscored coordinate is left unrecorded.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.health.store
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.health.test {
     requires build.jenesis.repository.health;

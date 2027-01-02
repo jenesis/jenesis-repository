@@ -17,10 +17,6 @@
  * through is deliberately <em>not</em> here: it rides the
  * {@code build.jenesis.repository.feed} support module, which the implementation modules require and this
  * contract module never does.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.compliance {
     requires build.jenesis.repository.scope;

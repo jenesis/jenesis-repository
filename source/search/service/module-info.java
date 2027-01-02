@@ -2,10 +2,6 @@
  * The one search a repository answers, which the API ({@code /api/search}), the console's search bar and the CLI call:
  * a lookup by name while a repository's full-text index is off (the default) and the index while it is on, each a
  * bounded page with a cursor and each hit screened. It also declares the setting choosing between them.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.search.service {
     requires transitive build.jenesis.repository.search;

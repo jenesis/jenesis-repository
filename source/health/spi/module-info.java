@@ -7,10 +7,6 @@
  * {@link build.jenesis.repository.compliance.HealthSource}. Its
  * {@link build.jenesis.repository.health.HealthLedger#scanned health stamp} records the last refresh for views to show.
  * With no persistence module {@code installed()} is empty and everything falls back to the live source.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.health {
     // The shared ceiling the streaming default refuses past.

@@ -2,10 +2,6 @@
  * The PyPI format as a plugin module: a {@link build.jenesis.repository.format.RepositoryFormat} for {@code /pypi/...},
  * accepting twine's multipart upload through {@code build.jenesis.repository.multipart} and serving the PEP 503 simple
  * index from stored pages the upload maintains.
- *
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
- * @jenesis.release 25
  */
 module build.jenesis.repository.format.pypi {
     requires build.jenesis.repository.format;

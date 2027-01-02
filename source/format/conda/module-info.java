@@ -5,10 +5,7 @@
  * write, and downloads - with an {@link build.jenesis.repository.format.ArtifactLayout} declaring the {@code "conda"}
  * ecosystem. It proxies an upstream channel and imports a {@code conda} channel through its own publish path.
  *
- * @jenesis.release 25
  * @jenesis.alias aircompressor io.airlift/aircompressor-v3
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.format.conda {
     requires build.jenesis.repository.format;

@@ -4,10 +4,6 @@
  * not resolve; promotion re-publishes each held artifact through its format's layout and records it in the inventory,
  * copying no bytes. {@link build.jenesis.repository.staging.store.StagingReapTask} drops abandoned stagings and sealed
  * markers past {@code staging-ttl}.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.staging.store {
     requires build.jenesis.repository.staging;

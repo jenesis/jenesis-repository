@@ -22,13 +22,10 @@
  * aliased client ({@code google.api.client} 2.9.1 maps to another artifact in the hosted module index) resolves in a
  * second pass of its own, after the storage service's path has reached the client without it.
  *
- * @jenesis.release 25
  * @jenesis.alias google.api.client com.google.api-client/google-api-client
  * @jenesis.alias io.grpc io.grpc/grpc-api
  * @jenesis.alias io.opencensus.api io.opencensus/opencensus-api
  * @jenesis.alias io.opencensus.contrib.http.util io.opencensus/opencensus-contrib-http-util
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  * @jenesis.exclude com.google.auth.oauth2 com.google.auto.value/auto-value-annotations javax.annotation/javax.annotation-api com.google.guava/listenablefuture com.google.code.findbugs/jsr305 io.grpc/grpc-context
  * @jenesis.exclude google.api.client com.google.http-client/google-http-client-apache-v2 org.apache.httpcomponents/httpclient org.apache.httpcomponents/httpcore com.google.auto.value/auto-value-annotations javax.annotation/javax.annotation-api com.google.guava/listenablefuture com.google.code.findbugs/jsr305 io.grpc/grpc-context
  * @jenesis.exclude com.google.api.services.storage com.google.http-client/google-http-client-apache-v2 org.apache.httpcomponents/httpclient org.apache.httpcomponents/httpcore com.google.auto.value/auto-value-annotations javax.annotation/javax.annotation-api com.google.guava/listenablefuture com.google.code.findbugs/jsr305 io.grpc/grpc-context

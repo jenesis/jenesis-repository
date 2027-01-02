@@ -9,10 +9,7 @@
  * and {@code netty-codec-protobuf} require optional peers without {@code static}, failing a boot layer that carries
  * them, so those two stay excluded.
  *
- * @jenesis.release 25
  * @jenesis.exclude com.azure.storage.blob com.azure/azure-core-http-netty io.netty/netty-codec-marshalling io.netty/netty-codec-protobuf
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.store.azure {
     exports build.jenesis.repository.store.azure;

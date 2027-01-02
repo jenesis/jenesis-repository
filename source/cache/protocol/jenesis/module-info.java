@@ -5,10 +5,6 @@
  *
  * <p>Nothing beyond the SPI and {@code java.base}: a protocol translates a path into a record, so it is tested by
  * calling it.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.cache.protocol.jenesis {
     requires build.jenesis.repository.cache.protocol;

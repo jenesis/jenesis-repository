@@ -11,12 +11,9 @@
  * contract. {@code SigningKeys} keeps the secret key sealed with the deployment's master key, whose cipher lives in the
  * settings module.
  *
- * @jenesis.release 25
  * @jenesis.alias org.bouncycastle.pg org.bouncycastle/bcpg-jdk18on
  * @jenesis.alias org.bouncycastle.pkix org.bouncycastle/bcpkix-jdk18on
  * @jenesis.alias org.bouncycastle.provider org.bouncycastle/bcprov-jdk18on
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.format.signing {
     requires transitive build.jenesis.repository.format;

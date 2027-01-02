@@ -6,12 +6,8 @@
  * {@code LoginContributor} bean seam. The format SPI is required so the browse can mark each namespace with its
  * format's mark, or as an orphan.
  *
- * @jenesis.release 25
  * @jenesis.exclude spring.boot.starter.jetty org.apache.tomcat.embed/tomcat-embed-el
  * @jenesis.exclude spring.security.oauth2.client com.nimbusds/oauth2-oidc-sdk
- *
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.ui {
     requires build.jenesis.repository.net.http;

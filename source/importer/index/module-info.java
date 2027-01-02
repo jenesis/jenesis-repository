@@ -7,10 +7,6 @@
  * {@link build.jenesis.repository.format.RepositoryFormat}s, and each enumerated coordinate streams lazily to the
  * orchestrator, which routes it to that format's importer; the connector knows no ecosystem. This product serves the
  * same standard indexes, so it can be walked by this connector too.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.importer.index {
     requires build.jenesis.repository.importer;

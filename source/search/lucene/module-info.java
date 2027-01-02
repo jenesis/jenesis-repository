@@ -8,10 +8,6 @@
  * rebuilds from truth (and removes a switched-off index), the settings, and a
  * {@link build.jenesis.repository.search.SearchQueryProvider}. The index is derived data in the repository's own store:
  * another format version is rebuilt, never migrated.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.search.lucene {
     requires build.jenesis.repository.search;

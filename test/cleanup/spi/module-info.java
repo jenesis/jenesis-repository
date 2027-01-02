@@ -3,10 +3,7 @@
  * store, no sweep engine and no scheduler behind them. The engine that applies a plan is discovered through
  * {@code RetentionProvider} and is asserted where it is installed.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.cleanup
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.cleanup.contract.test {
     requires build.jenesis.repository.cleanup;

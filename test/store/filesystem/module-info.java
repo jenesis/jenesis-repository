@@ -9,10 +9,7 @@
  * read path. The cross-backend {@link build.jenesis.repository.store.ArtifactStore} contract itself lives in the
  * shared {@code StoreContract} kit and runs against this backend from {@code test/store/contract}.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.store.filesystem
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.store.filesystem.test {
     requires build.jenesis.repository.store;

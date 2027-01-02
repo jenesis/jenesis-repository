@@ -5,10 +5,7 @@
  * untouched (the carry property at the section level), a newer-format document is refused rather than
  * downgrade-rewritten, and the provider is ServiceLoader-discovered.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.metadata.store
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.metadata.store.test {
     requires build.jenesis.repository.metadata;

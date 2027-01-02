@@ -6,10 +6,7 @@
  * in-process against a temp directory, which is why it belongs in the fastest lane rather than behind the
  * per-ecosystem legs that observe the same marks through a real client.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.format.lifecycle
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.format.lifecycle.test {
     requires build.jenesis.repository.format.lifecycle;

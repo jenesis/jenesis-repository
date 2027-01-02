@@ -6,10 +6,7 @@
  * hold lifecycle and its discovered release observers. The gate is driven through its explicit seams - an injected {@code ComplianceGate} and a test
  * {@code QualityInspector} discovered as a service - so no server boots.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.gate
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.gate.test {
     requires build.jenesis.repository.scope;

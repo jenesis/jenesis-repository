@@ -2,10 +2,6 @@
  * The RubyGems format as a plugin module: a {@link build.jenesis.repository.format.RepositoryFormat} for
  * {@code /rubygems/...} - the compact index, a raw {@code .gem} push, downloads, and pull-through of an upstream
  * compact index - reading the gem with Commons Compress and its gemspec with SnakeYAML.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.format.gems {
     requires build.jenesis.repository.format;

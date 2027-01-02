@@ -9,8 +9,6 @@
  *
  * <p>The table is shared; the policy is not: what a caller does about a host that will not resolve, or a URI without a
  * host, differs deliberately and stays with the caller. Nothing but {@code java.base}, so anything may require it.
- *
- * @jenesis.release 25
  */
 module build.jenesis.repository.net {
     exports build.jenesis.repository.net;

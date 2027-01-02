@@ -5,10 +5,7 @@
  * <p>No server, no client, no container - the cache over a real storage backend under a {@code @TempDir}. What a
  * build tool makes of it is asserted where the tools run.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.cache.server
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.cache.server.contract.test {
     requires build.jenesis.repository.cache.server;

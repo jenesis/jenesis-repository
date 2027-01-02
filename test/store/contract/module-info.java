@@ -15,10 +15,7 @@
  * graph the census needs: a backend module omitted here disappears from {@code ServiceLoader}, and the census fails
  * because the source {@code provides} scan still declares it.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.store.testkit
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.store.contract.test {
     requires build.jenesis.repository.store;

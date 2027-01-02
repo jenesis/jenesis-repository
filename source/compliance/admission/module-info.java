@@ -10,10 +10,6 @@
  * <p>Verification uses {@code java.base} crypto and Jackson over the same DSSE encoding the repository's own provenance
  * signer produces, with no signing library and no network call - the trust anchor is a configured key. No artifact blob
  * is buffered. An admitted referrer stays stored and served beside its artifact.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.compliance.admission {
     requires build.jenesis.repository.compliance;

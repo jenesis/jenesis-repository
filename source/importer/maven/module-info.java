@@ -5,10 +5,6 @@
  * repository index ({@code .index/nexus-maven-repository-index.gz}) with each coordinate refreshed through its
  * {@code maven-metadata.xml}. A source with neither (GitHub Packages, say) needs its vendor API, as do registry
  * formats. Discovered by {@code ServiceLoader}, so generic Maven import is present exactly when this module is.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.importer.maven {
     requires build.jenesis.repository.importer;

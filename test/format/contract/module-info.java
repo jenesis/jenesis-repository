@@ -20,10 +20,7 @@
  * implements and the core ships empty - so without a discovered screen there is no way to hold a Maven, Jenesis
  * or raw version at all. The interceptor is a two-line delegation to the testkit's {@code ContractHold} convention.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.format.testkit
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.format.contract.test {
     requires build.jenesis.repository.format;

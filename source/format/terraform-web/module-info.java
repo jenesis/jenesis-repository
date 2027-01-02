@@ -4,10 +4,6 @@
  * since Terraform derives the URL from the host of a source address, so it is a server-level contribution through
  * {@code ServerModuleProvider}. Without this module a deployment still serves both registry protocols to a client
  * addressing them directly, and is not discoverable by {@code terraform init}.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.format.terraform.web {
     requires build.jenesis.repository.scope;

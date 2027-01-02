@@ -6,10 +6,6 @@
  * rank-index pass, and the {@link build.jenesis.repository.maintenance.StorageNamespace} for what lives outside the
  * document. Reclamation rides eviction of a coordinate's last version. Without this module the health SPI resolves to
  * nothing and every surface falls back to the live probe.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.health.store {
     requires build.jenesis.repository.health;

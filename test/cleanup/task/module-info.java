@@ -5,10 +5,7 @@
  * exactly the evictions it planned. No store and no network, against a fixed clock. What a policy decides is
  * asserted against the contract alone, where it needs no engine at all.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.cleanup.task
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.cleanup.test {
     requires build.jenesis.repository.cleanup;

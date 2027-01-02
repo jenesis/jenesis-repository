@@ -10,10 +10,7 @@
  * re-importing, restarts once when the cursor no longer appears, and surfaces an index failure mid-walk as the
  * job's failure.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.importer.index
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.importer.index.test {
     requires build.jenesis.repository.importer.index;

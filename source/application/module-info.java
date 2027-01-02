@@ -6,11 +6,7 @@
  * here. Component scan covers only this package, so every kernel bean Spring must see is declared by a {@code @Bean}
  * method here. Open so Spring can reflect over the beans and controllers.
  *
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
- * @jenesis.release 25
  * @jenesis.exclude spring.boot.starter.jetty org.apache.tomcat.embed/tomcat-embed-el
- *
  */
 open module build.jenesis.repository.application {
     requires build.jenesis.repository.server.kernel;

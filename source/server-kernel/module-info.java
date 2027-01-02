@@ -37,11 +37,6 @@
  * kernel types behind Spring MVC and registers the kernel's Spring-visible beans explicitly - the 13+ feature-web
  * modules require only this kernel. Open so Spring can reflect over the kernel beans the application module
  * registers.
- *
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
- * @jenesis.release 25
- *
  */
 open module build.jenesis.repository.server.kernel {
     requires transitive build.jenesis.repository.server;

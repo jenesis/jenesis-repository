@@ -6,10 +6,6 @@
  * {@link build.jenesis.repository.maintenance.MaintenanceTaskProvider} answering to {@code webhook} drains it under an
  * exclusive lease: HMAC-SHA256 signed, filtered by event type, with exponential backoff and a terminal park, at least
  * once. The payload is small metadata and the endpoints a per-tenant setting.
- *
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
- * @jenesis.release 25
  */
 module build.jenesis.repository.webhook {
     requires build.jenesis.repository.net.http;

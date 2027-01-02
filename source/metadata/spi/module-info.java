@@ -7,10 +7,6 @@
  * {@link build.jenesis.repository.metadata.MetadataDocument} owns the total, section-carrying read and the format
  * guard, so an older node never drops a newer writer's section; each subsystem mutates its own section, alone or in a
  * batch, through the discovered {@link build.jenesis.repository.metadata.MetadataProvider}.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.metadata {
     requires transitive build.jenesis.repository.store;

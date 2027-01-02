@@ -7,10 +7,6 @@
  * ({@link build.jenesis.repository.closure.spi.ClosureSection}) and what it reaches that is held for review or carries
  * findings ({@link build.jenesis.repository.closure.spi.ExposureSection}) - which a surface reads without depending on
  * the pass that wrote them.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.closure.spi {
     requires transitive build.jenesis.repository.store;

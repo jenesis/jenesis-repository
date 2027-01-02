@@ -9,10 +9,7 @@
  * build.jenesis.repository.observation.ObservabilityReport} aggregation - both from an explicit set of sources and
  * through the {@link java.util.ServiceLoader} discovery a {@code provides}-declared test source proves.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.observation
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.observation.test {
     requires build.jenesis.repository.observation;

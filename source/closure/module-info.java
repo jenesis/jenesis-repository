@@ -26,10 +26,6 @@
  * and declared dependents. A version evicted, or whose closure is cleared to be resolved again, takes its rows back
  * ({@link build.jenesis.repository.closure.ClosureEvictionObserver},
  * {@link build.jenesis.repository.closure.spi.RetiredClosures}).
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.closure {
     requires transitive build.jenesis.repository.store;

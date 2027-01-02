@@ -24,10 +24,6 @@
  * implementation, no server - so both this repository's and the downstream distribution's test modules can require it
  * for their own consumer fixtures exactly as they already require the store testkit. The classes are test doubles;
  * nothing here provides a service, so the module is inert on a runtime graph.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.walk.testkit {
     requires transitive build.jenesis.repository.walk;

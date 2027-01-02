@@ -4,10 +4,7 @@
  * is not connected to once its name rebinds to a private address. Every exchange is with a loopback server in the
  * test's own JVM.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.net.http
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.net.http.test {
     requires build.jenesis.repository.net.http;

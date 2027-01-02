@@ -13,10 +13,6 @@
  * <p>Assertion-library-free: a check throws {@link java.lang.AssertionError} naming the source, the property and the
  * expectation. The JUnit driver, the fixtures and the census live under {@code test/closure/contract}. Nothing here
  * provides a service.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.closure.testkit {
     requires transitive build.jenesis.repository.closure;

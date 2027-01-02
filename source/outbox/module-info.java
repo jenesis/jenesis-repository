@@ -10,10 +10,6 @@
  *
  * <p>The backlog's retention is the mechanism's own dial, declared here once, which is why this module reads the
  * settings and maintenance contracts.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 module build.jenesis.repository.outbox {
     // The queue is small store objects, so the store type is in the constructor; a user already holds a store, so the

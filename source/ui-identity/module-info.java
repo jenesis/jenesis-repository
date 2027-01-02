@@ -7,10 +7,6 @@
  * <p>A module of its own so key login, SAML, OIDC and the SCIM provisioner reach these classes without requiring the
  * whole console. It needs the authorization store's contract, the store's documents, the console module's seams, the
  * domain layer's tenant marker, Spring Security's authority type and Spring Boot's properties binding.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.ui.identity {
     requires build.jenesis.repository.ui;

@@ -17,9 +17,6 @@
  * and so is the descriptor-less {@code maven-artifact}, which reaches the module path only through the alias giving it
  * the name versatile's descriptor requires.
  *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  * @jenesis.alias org.semver4j org.semver4j/semver4j
  * @jenesis.alias io.github.nscuro.versatile.core io.github.nscuro/versatile-core
  * @jenesis.alias org.apache.maven.v3.artifact org.apache.maven/maven-artifact

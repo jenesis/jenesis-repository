@@ -4,10 +4,7 @@
  * distance from the root, two versions of one package each placed, and what the lock leaves out of a consumer's build
  * left out of the closure.
  *
- * @jenesis.release 25
  * @jenesis.test build.jenesis.repository.closure.lock
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.closure.lock.test {
     requires build.jenesis.repository.blobs;

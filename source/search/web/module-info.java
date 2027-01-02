@@ -5,10 +5,6 @@
  * the one {@link build.jenesis.repository.search.service.RepositorySearch} and the licence inventory's stored report
  * ({@link build.jenesis.repository.compliance.inventory.LicenseReport}), plus the inventory's console screen. Open so
  * Spring can reflect over the controllers.
- *
- * @jenesis.release 25
- * @jenesis.bom pin-repository.properties
- * @jenesis.signature signature-repository.properties
  */
 open module build.jenesis.repository.search.web {
     exports build.jenesis.repository.search.web;
